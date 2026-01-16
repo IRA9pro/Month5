@@ -33,6 +33,7 @@ android {
     kotlinOptions {
         jvmTarget = "11"
     }
+    buildFeatures.viewBinding = true
 }
 
 dependencies {
@@ -45,4 +46,21 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+
+// 1. Networking
+    implementation(libs.retrofit)
+    implementation(libs.okhttp)
+    implementation(libs.logging.interceptor)
+
+// 2. Serialization
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.converter.kotlinx.serialization)
+
+// 3. Koin (DI)
+    implementation(libs.koin.android)
+    implementation(libs.koin.core)
+
+// 4. Coil (Images)
+    implementation(libs.coil)
+    implementation(libs.coil.network.okhttp)
 }
