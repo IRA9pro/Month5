@@ -18,4 +18,11 @@ data class Character(
 data class Place(
     val name: String,
     val url: String
-)
+) {
+    companion object {
+        fun empty() = Place(
+            name = "",
+            url = ""
+        )
+    }
+}
